@@ -219,9 +219,10 @@ docker compose up --build
 
 **4. Access the application**
 
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:8080
-- Swagger UI: http://localhost:8080/swagger-ui/index.html
+- **Frontend:** http://localhost:5173
+- **Backend API:** http://localhost:8080
+- **Swagger UI:** http://localhost:8080/swagger-ui.html
+- **OpenAPI Documentation:** http://localhost:8080/v3/api-docs
 
 ### Option 2: Run Locally Without Docker
 
