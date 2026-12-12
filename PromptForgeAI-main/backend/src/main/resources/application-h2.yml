@@ -1,0 +1,22 @@
+# Local development profile — runs on embedded H2 when Docker/Postgres is unavailable.
+# RAG embeddings fall back to in-memory cosine similarity (pgvector needs Postgres).
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/promptforge;AUTO_SERVER=TRUE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+  flyway:
+    enabled: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+app:
+  seed:
+    admin-email: admin@promptforge.ai
+    admin-password: ${ADMIN_PASSWORD:ChangeMe!2026}
